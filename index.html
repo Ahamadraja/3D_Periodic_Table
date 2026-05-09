@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Advanced 3D Periodic Table</title>
+
+  <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+
+  <div class="stars"></div>
+
+  <div class="gradient-bg"></div>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1 class="main-title">
+      3D PERIODIC TABLE
+    </h1>
+
+    <!-- Controls -->
+
+    <div class="controls">
+
+      <div class="controls-group">
+
+        <button class="toggle is-active"
+                id="table">
+          TABLE
+        </button>
+
+        <button class="toggle"
+                id="sphere">
+          SPHERE
+        </button>
+
+        <button class="toggle"
+                id="helix">
+          HELIX
+        </button>
+
+        <button class="toggle"
+                id="grid">
+          GRID
+        </button>
+
+    
+        <button class="toggle"
+                id="wave">
+          WAVE
+        </button>
+
+        <button class="toggle"
+                id="galaxy">
+          GALAXY
+        </button>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- 3D Scene -->
+
+  <main id="scene">
+
+    <div id="scene-content"
+         data-layout="table"></div>
+
+  </main>
+
+  <!-- Footer -->
+
+  <footer class="credits">
+
+    Futuristic 3D Periodic Table
+
+    <br>
+
+    <span class="footer-name">
+      Made with ❤️ by Ahmad
+    </span>
+
+  </footer>
+
+  <!-- Element Template -->
+
+  <template id="element">
+
+    <button class="element"
+            data-color="0">
+
+      <div class="element-number"></div>
+
+      <div class="element-symbol"></div>
+
+      <div class="element-title"></div>
+
+      <div class="element-description"></div>
+
+    </button>
+
+  </template>
+
+  <script type="module"
+          src="script.js"></script>
+
+</body>
+
+</html>
